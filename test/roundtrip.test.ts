@@ -30,7 +30,7 @@ class FileCodeNode extends CodeNode {
     // `CodeNode.exportJSON` became overloaded in lexical 0.52 (a `compact`
     // partial form), so the override states one signature that satisfies both
     // overloads and always emits the full serialized node plus `filename`.
-    void compact;
+    compact;
     return { ...super.exportJSON(), filename: this.__filename };
   }
 }
