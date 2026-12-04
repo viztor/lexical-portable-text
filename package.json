@@ -57,14 +57,14 @@
     "@portabletext/types": "^4.0.2"
   },
   "devDependencies": {
-    "@lexical/code": "0.53.0",
-    "@lexical/headless": "0.53.0",
-    "@lexical/link": "0.53.0",
-    "@lexical/list": "0.53.0",
-    "@lexical/rich-text": "0.53.0",
+    "@lexical/code": "0.54.0",
+    "@lexical/headless": "0.54.0",
+    "@lexical/link": "0.54.0",
+    "@lexical/list": "0.54.0",
+    "@lexical/rich-text": "0.54.0",
     "@types/node": "^26.6.10",
-    "@vitest/coverage-v8": "5.1.1",
-    "lexical": "0.53.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "lexical": "0.54.0",
     "typescript": "7.0.2",
     "vite-plus": "catalog:"
   },
