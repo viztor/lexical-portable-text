@@ -30,6 +30,8 @@ jobs:
       # `vp pack` alone does not: a wrong `files` list or `exports` map
       # passes every other check and only fails for a consumer.
       - run: vp run smoke
+      - name: Dead code (knip)
+        run: vp run check:dead-code
 
   # The declared `lexical` peer range is a promise to consumers. The main job
   # only ever exercises the newest version in it, so this job tests the floor.

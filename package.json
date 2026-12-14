@@ -48,13 +48,15 @@
     "verify": "vp check && vp test && vp pack && node scripts/smoke-package.mjs",
     "prepublishOnly": "vp run verify",
     "prepare": "vp config",
-    "ci": "vp run verify",
+    "check:dead-code": "knip --include files,dependencies",
+    "knip:audit": "knip --include exports,types --no-exit-code",
+    "ci": "vp run verify && vp run check:dead-code",
     "version:patch": "vp pm version patch --no-git-checks",
     "version:minor": "vp pm version minor --no-git-checks",
     "version:major": "vp pm version major --no-git-checks"
   },
   "dependencies": {
-    "@portabletext/types": "^4.0.2"
+    "@portabletext/types": "^4.0.3"
   },
   "devDependencies": {
     "@lexical/code": "0.54.0",
@@ -62,8 +64,9 @@
     "@lexical/link": "0.54.0",
     "@lexical/list": "0.54.0",
     "@lexical/rich-text": "0.54.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "5.1.2",
+    "knip": "^6.56.0",
     "lexical": "0.54.0",
     "typescript": "7.0.2",
     "vite-plus": "catalog:"
@@ -74,5 +77,5 @@
   "engines": {
     "node": ">=24.11.0"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
